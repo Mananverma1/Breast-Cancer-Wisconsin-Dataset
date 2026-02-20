@@ -1,6 +1,7 @@
 # Breast Cancer SVM Classification
 
 **Author:** Manan Verma
+
 **Project Type:** Machine Learning - Binary Classification
 
 ## Business Context
